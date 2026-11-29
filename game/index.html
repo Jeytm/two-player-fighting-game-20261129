@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ember Clash — a two-player fighting game</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #12081f;
+    color: #f5ead6;
+    font-family: 'Trebuchet MS', 'Segoe UI', sans-serif;
+  }
+  .wrap {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 12px 12px 24px;
+  }
+  h1 {
+    margin: 6px 0 2px;
+    font-size: 26px;
+    color: #ffd23e;
+    letter-spacing: 1px;
+  }
+  p.sub {
+    margin: 0 0 10px;
+    color: #d8c9ae;
+    font-size: 14px;
+  }
+  canvas {
+    display: block;
+    width: 100%;
+    height: auto;
+    background: #1b1035;
+    border: 3px solid #5b2350;
+    border-radius: 10px;
+  }
+  .bar {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    margin-top: 10px;
+    flex-wrap: wrap;
+  }
+  .bar button {
+    background: #e8392e;
+    color: #fff;
+    border: 2px solid #1b1035;
+    border-radius: 8px;
+    padding: 8px 16px;
+    font: bold 15px 'Trebuchet MS', sans-serif;
+    cursor: pointer;
+  }
+  .bar button:hover { background: #ffd23e; color: #1b1035; }
+  .keys {
+    font-size: 13px;
+    color: #d8c9ae;
+    line-height: 1.7;
+  }
+  .keys b { color: #ffd23e; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>EMBER CLASH</h1>
+  <p class="sub">Kira, the Ember Blade, versus Bram, the Storm Brawler — two players, one keyboard, one screen. First to 2 round wins takes the match.</p>
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div class="bar">
+    <button id="mute">Sound: ON (M)</button>
+    <span class="keys">
+      <b>P1 Kira:</b> A/D move · W jump · S block · F jab · G heavy · H sweep · J Ember Wave &nbsp;|&nbsp;
+      <b>P2 Bram:</b> Arrows move/jump/block · , jab · . heavy · / sweep · Right Shift Storm Bolt<br>
+      Click a fighter to taunt · Esc pauses · Enter starts / rematches
+    </span>
+  </div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
